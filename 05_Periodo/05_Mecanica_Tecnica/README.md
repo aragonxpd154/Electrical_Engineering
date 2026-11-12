@@ -1,6 +1,6 @@
 # Mecânica Técnica
 
-**5º período** · **40 h** · **Situação:** 🟡 Cursando
+**5º período** · **40 h** · **Situação:** ✅ Aprovado
 
 [← Voltar à grade curricular](../../README.md)
 

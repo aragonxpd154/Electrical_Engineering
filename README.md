@@ -6,7 +6,7 @@ Repositório de estudos organizado pela **grade curricular de Engenharia Elétri
 
 ## 📊 Progresso
 
-`█████████░░░░░░░░░░░` **49%** da carga horária (1760 h de 3600 h) · 27 disciplinas concluídas · 4 em curso · **520 exercícios com gabarito**
+`██████████░░░░░░░░░░` **50%** da carga horária (1800 h de 3600 h) · 28 disciplinas concluídas · 3 em curso · **520 exercícios com gabarito**
 
 Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 
@@ -60,7 +60,7 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 | [Eletrônica Básica](05_Periodo/02_Eletronica_Basica/) | 80 h | ✅ | [10 questões](05_Periodo/02_Eletronica_Basica/Exercicios.md) | 📂 |
 | [Introdução aos Sistemas Elétricos de Potência](05_Periodo/03_Introducao_aos_SEP/) | 40 h | ⬜ | [9 questões](05_Periodo/03_Introducao_aos_SEP/Exercicios.md) | 📂 |
 | [Laboratório de Física](05_Periodo/04_Laboratorio_de_Fisica/) | 40 h | ✅ | [7 questões](05_Periodo/04_Laboratorio_de_Fisica/Exercicios.md) | 📂 |
-| [Mecânica Técnica](05_Periodo/05_Mecanica_Tecnica/) | 40 h | 🟡 | [9 questões](05_Periodo/05_Mecanica_Tecnica/Exercicios.md) | 📂 |
+| [Mecânica Técnica](05_Periodo/05_Mecanica_Tecnica/) | 40 h | ✅ | [9 questões](05_Periodo/05_Mecanica_Tecnica/Exercicios.md) | 📂 |
 | [Meio Ambiente, Sustentabilidade, Eficiência Energética e Energias Renováveis](05_Periodo/06_Meio_Ambiente_e_Energias_Renovaveis/) | 80 h | ✅ | [9 questões](05_Periodo/06_Meio_Ambiente_e_Energias_Renovaveis/Exercicios.md) | 📂 |
 
 ### 6º período
