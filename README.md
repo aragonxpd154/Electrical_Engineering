@@ -1,4 +1,4 @@
-# ⚡ Engenharia Elétrica — UVV
+# ⚡ Engenharia Elétrica - UVV
 
 Repositório de estudos organizado pela **grade curricular de Engenharia Elétrica da UVV** (Universidade Vila Velha), com listas de exercícios autorais e gabaritos por disciplina, material de apoio, bibliografia e trilhas extras.
 
@@ -16,10 +16,10 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 
 | Disciplina | CH | Situação | Exercícios | Material antigo |
 |---|:-:|:-:|:-:|:-:|
-| [Desenho Universal](01_Periodo/01_Desenho_Universal/) | 40 h | ✅ | [5 questões](01_Periodo/01_Desenho_Universal/Exercicios.md) | — |
-| [Inovação e Design Thinking](01_Periodo/02_Inovacao_e_Design_Thinking/) | 80 h | ✅ | [4 questões](01_Periodo/02_Inovacao_e_Design_Thinking/Exercicios.md) | — |
-| [Introdução à Engenharia](01_Periodo/03_Introducao_a_Engenharia/) | 40 h | ✅ | [8 questões](01_Periodo/03_Introducao_a_Engenharia/Exercicios.md) | — |
-| [Introdução ao Cálculo](01_Periodo/04_Introducao_ao_Calculo/) | 80 h | ✅ | [17 questões](01_Periodo/04_Introducao_ao_Calculo/Exercicios.md) | — |
+| [Desenho Universal](01_Periodo/01_Desenho_Universal/) | 40 h | ✅ | [5 questões](01_Periodo/01_Desenho_Universal/Exercicios.md) | - |
+| [Inovação e Design Thinking](01_Periodo/02_Inovacao_e_Design_Thinking/) | 80 h | ✅ | [4 questões](01_Periodo/02_Inovacao_e_Design_Thinking/Exercicios.md) | - |
+| [Introdução à Engenharia](01_Periodo/03_Introducao_a_Engenharia/) | 40 h | ✅ | [8 questões](01_Periodo/03_Introducao_a_Engenharia/Exercicios.md) | - |
+| [Introdução ao Cálculo](01_Periodo/04_Introducao_ao_Calculo/) | 80 h | ✅ | [17 questões](01_Periodo/04_Introducao_ao_Calculo/Exercicios.md) | - |
 
 ### 2º período
 
@@ -49,8 +49,8 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 | [Eletromagnetismo](04_Periodo/02_Eletromagnetismo/) | 80 h | ✅ | [18 questões](04_Periodo/02_Eletromagnetismo/Exercicios.md) | 📂 |
 | [Equações Diferenciais](04_Periodo/03_Equacoes_Diferenciais/) | 40 h | ✅ | [17 questões](04_Periodo/03_Equacoes_Diferenciais/Exercicios.md) | 📂 |
 | [Estrutura de Materiais](04_Periodo/04_Estrutura_de_Materiais/) | 40 h | ✅ | [12 questões](04_Periodo/04_Estrutura_de_Materiais/Exercicios.md) | 📂 |
-| [Introdução à Termodinâmica](04_Periodo/05_Introducao_a_Termodinamica/) | 40 h | ✅ | [10 questões](04_Periodo/05_Introducao_a_Termodinamica/Exercicios.md) | — |
-| [Projeto Integrador em Engenharia I](04_Periodo/06_Projeto_Integrador_I/) | 40 h | ✅ | [3 questões](04_Periodo/06_Projeto_Integrador_I/Exercicios.md) | — |
+| [Introdução à Termodinâmica](04_Periodo/05_Introducao_a_Termodinamica/) | 40 h | ✅ | [10 questões](04_Periodo/05_Introducao_a_Termodinamica/Exercicios.md) | - |
+| [Projeto Integrador em Engenharia I](04_Periodo/06_Projeto_Integrador_I/) | 40 h | ✅ | [3 questões](04_Periodo/06_Projeto_Integrador_I/Exercicios.md) | - |
 
 ### 5º período
 
@@ -68,10 +68,10 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 | Disciplina | CH | Situação | Exercícios | Material antigo |
 |---|:-:|:-:|:-:|:-:|
 | [Eletrônica Digital](06_Periodo/01_Eletronica_Digital/) | 80 h | ✅ | [14 questões](06_Periodo/01_Eletronica_Digital/Exercicios.md) | 📂 |
-| [Empreendedorismo e Negócios](06_Periodo/02_Empreendedorismo_e_Negocios/) | 80 h | ☑️ | [4 questões](06_Periodo/02_Empreendedorismo_e_Negocios/Exercicios.md) | — |
+| [Empreendedorismo e Negócios](06_Periodo/02_Empreendedorismo_e_Negocios/) | 80 h | ☑️ | [4 questões](06_Periodo/02_Empreendedorismo_e_Negocios/Exercicios.md) | - |
 | [Fenômenos de Transporte](06_Periodo/03_Fenomenos_de_Transporte/) | 40 h | ✅ | [10 questões](06_Periodo/03_Fenomenos_de_Transporte/Exercicios.md) | 📂 |
 | [Instrumentação Industrial](06_Periodo/04_Instrumentacao_Industrial/) | 80 h | ✅ | [14 questões](06_Periodo/04_Instrumentacao_Industrial/Exercicios.md) | 📂 |
-| [Projeto Integrador em Engenharia II](06_Periodo/05_Projeto_Integrador_II/) | 40 h | ⬜ | [3 questões](06_Periodo/05_Projeto_Integrador_II/Exercicios.md) | — |
+| [Projeto Integrador em Engenharia II](06_Periodo/05_Projeto_Integrador_II/) | 40 h | ⬜ | [3 questões](06_Periodo/05_Projeto_Integrador_II/Exercicios.md) | - |
 | [Sinais e Sistemas](06_Periodo/06_Sinais_e_Sistemas/) | 80 h | 🟡 | [12 questões](06_Periodo/06_Sinais_e_Sistemas/Exercicios.md) | 📂 |
 
 ### 7º período
@@ -90,7 +90,7 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 | Disciplina | CH | Situação | Exercícios | Material antigo |
 |---|:-:|:-:|:-:|:-:|
 | [Administração e Aspectos Legais](08_Periodo/01_Administracao_e_Aspectos_Legais/) | 80 h | ✅ | [7 questões](08_Periodo/01_Administracao_e_Aspectos_Legais/Exercicios.md) | 📂 |
-| [Gestão de Projetos](08_Periodo/02_Gestao_de_Projetos/) | 80 h | ⬜ | [7 questões](08_Periodo/02_Gestao_de_Projetos/Exercicios.md) | — |
+| [Gestão de Projetos](08_Periodo/02_Gestao_de_Projetos/) | 80 h | ⬜ | [7 questões](08_Periodo/02_Gestao_de_Projetos/Exercicios.md) | - |
 | [Princípios das Comunicações](08_Periodo/03_Principios_das_Comunicacoes/) | 80 h | ⬜ | [12 questões](08_Periodo/03_Principios_das_Comunicacoes/Exercicios.md) | 📂 |
 | [Projeto de Sistemas Realimentados](08_Periodo/04_Projeto_de_Sistemas_Realimentados/) | 40 h | ⬜ | [10 questões](08_Periodo/04_Projeto_de_Sistemas_Realimentados/Exercicios.md) | 📂 |
 | [Sistemas Embarcados](08_Periodo/05_Sistemas_Embarcados/) | 80 h | ⬜ | [12 questões](08_Periodo/05_Sistemas_Embarcados/Exercicios.md) | 📂 |
@@ -100,20 +100,20 @@ Legenda: ✅ Aprovado · ☑️ Dispensado · 🟡 Cursando · ⬜ A cursar
 | Disciplina | CH | Situação | Exercícios | Material antigo |
 |---|:-:|:-:|:-:|:-:|
 | [Economia da Engenharia](09_Periodo/01_Economia_da_Engenharia/) | 80 h | ⬜ | [8 questões](09_Periodo/01_Economia_da_Engenharia/Exercicios.md) | 📂 |
-| [Estágio Supervisionado em Engenharia Elétrica](09_Periodo/02_Estagio_Supervisionado/) | 160 h | ⬜ | [guia](09_Periodo/02_Estagio_Supervisionado/Guia.md) | — |
-| [Optativa (1)](09_Periodo/03_Optativa/) | 80 h | ⬜ | [guia](09_Periodo/03_Optativa/Guia.md) | — |
+| [Estágio Supervisionado em Engenharia Elétrica](09_Periodo/02_Estagio_Supervisionado/) | 160 h | ⬜ | [guia](09_Periodo/02_Estagio_Supervisionado/Guia.md) | - |
+| [Optativa (1)](09_Periodo/03_Optativa/) | 80 h | ⬜ | [guia](09_Periodo/03_Optativa/Guia.md) | - |
 | [Robótica Industrial](09_Periodo/04_Robotica_Industrial/) | 40 h | ⬜ | [9 questões](09_Periodo/04_Robotica_Industrial/Exercicios.md) | 📂 |
-| [Trabalho de Conclusão de Curso em Engenharia Elétrica I](09_Periodo/05_TCC_I/) | 80 h | ⬜ | [guia](09_Periodo/05_TCC_I/Guia.md) | — |
+| [Trabalho de Conclusão de Curso em Engenharia Elétrica I](09_Periodo/05_TCC_I/) | 80 h | ⬜ | [guia](09_Periodo/05_TCC_I/Guia.md) | - |
 
 ### 10º período
 
 | Disciplina | CH | Situação | Exercícios | Material antigo |
 |---|:-:|:-:|:-:|:-:|
-| [Acionamento e Proteção de Sistemas Elétricos](10_Periodo/01_Acionamento_e_Protecao/) | 40 h | ⬜ | [9 questões](10_Periodo/01_Acionamento_e_Protecao/Exercicios.md) | — |
-| [Atividades Complementares em Engenharia Elétrica](10_Periodo/02_Atividades_Complementares/) | 60 h | ⬜ | [guia](10_Periodo/02_Atividades_Complementares/Guia.md) | — |
+| [Acionamento e Proteção de Sistemas Elétricos](10_Periodo/01_Acionamento_e_Protecao/) | 40 h | ⬜ | [9 questões](10_Periodo/01_Acionamento_e_Protecao/Exercicios.md) | - |
+| [Atividades Complementares em Engenharia Elétrica](10_Periodo/02_Atividades_Complementares/) | 60 h | ⬜ | [guia](10_Periodo/02_Atividades_Complementares/Guia.md) | - |
 | [Instalações Elétricas Industriais](10_Periodo/03_Instalacoes_Eletricas_Industriais/) | 40 h | ⬜ | [9 questões](10_Periodo/03_Instalacoes_Eletricas_Industriais/Exercicios.md) | 📂 |
 | [Redes Industriais de Computadores](10_Periodo/04_Redes_Industriais/) | 80 h | ⬜ | [11 questões](10_Periodo/04_Redes_Industriais/Exercicios.md) | 📂 |
-| [Trabalho de Conclusão de Curso em Engenharia Elétrica II](10_Periodo/05_TCC_II/) | 100 h | ⬜ | [guia](10_Periodo/05_TCC_II/Guia.md) | — |
+| [Trabalho de Conclusão de Curso em Engenharia Elétrica II](10_Periodo/05_TCC_II/) | 100 h | ⬜ | [guia](10_Periodo/05_TCC_II/Guia.md) | - |
 
 ## ➕ Trilhas complementares
 
@@ -121,7 +121,7 @@ Conteúdos fora da grade que agregam à formação (ou material antigo sem disci
 
 | Trilha | Exercícios | Material antigo |
 |---|:-:|:-:|
-| [Telecomunicações e Radiodifusão (trilha extra)](Complementares/Telecom_e_Radiodifusao/) | [13 questões](Complementares/Telecom_e_Radiodifusao/Exercicios.md) | — |
+| [Telecomunicações e Radiodifusão (trilha extra)](Complementares/Telecom_e_Radiodifusao/) | [13 questões](Complementares/Telecom_e_Radiodifusao/Exercicios.md) | - |
 | [Cálculo Numérico](Complementares/Calculo_Numerico/) | [5 questões](Complementares/Calculo_Numerico/Exercicios.md) | 📂 |
 | [Eletrônica de Potência](Complementares/Eletronica_de_Potencia/) | [5 questões](Complementares/Eletronica_de_Potencia/Exercicios.md) | 📂 |
 | [Robótica Móvel](Complementares/Robotica_Movel/) | [3 questões](Complementares/Robotica_Movel/Exercicios.md) | 📂 |
