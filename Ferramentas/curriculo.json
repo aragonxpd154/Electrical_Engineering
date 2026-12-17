@@ -335,7 +335,7 @@
    "pasta": "04_Periodo/01_Circuitos_Eletricos_II",
    "nome": "Circuitos Elétricos II",
    "ch": 80,
-   "situacao": "Cursando",
+   "situacao": "Aprovado",
    "topicos": [
     "Potência em CA: ativa, reativa, aparente e fator de potência; correção do FP",
     "Circuitos trifásicos equilibrados (Y e Δ) e potência trifásica",
@@ -748,7 +748,7 @@
    "pasta": "06_Periodo/06_Sinais_e_Sistemas",
    "nome": "Sinais e Sistemas",
    "ch": 80,
-   "situacao": "Cursando",
+   "situacao": "Aprovado",
    "topicos": [
     "Classificação de sinais e sistemas (LIT, causalidade, estabilidade)",
     "Convolução contínua e discreta",
@@ -781,7 +781,7 @@
    "pasta": "07_Periodo/01_Eletronica_Analogica",
    "nome": "Eletrônica Analógica",
    "ch": 80,
-   "situacao": "Cursando",
+   "situacao": "Aprovado",
    "topicos": [
     "Amplificadores com TBJ e MOSFET (pequenos sinais)",
     "Amplificador operacional ideal: inversor, não inversor, somador, integrador",

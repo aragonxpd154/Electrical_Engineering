@@ -1,6 +1,6 @@
 # Circuitos Elétricos II
 
-**4º período** · **80 h** · **Situação:** 🟡 Cursando
+**4º período** · **80 h** · **Situação:** ✅ Aprovado
 
 [← Voltar à grade curricular](../../README.md)
 

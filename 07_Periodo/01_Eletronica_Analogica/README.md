@@ -1,6 +1,6 @@
 # Eletrônica Analógica
 
-**7º período** · **80 h** · **Situação:** 🟡 Cursando
+**7º período** · **80 h** · **Situação:** ✅ Aprovado
 
 [← Voltar à grade curricular](../../README.md)
 
